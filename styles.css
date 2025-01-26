@@ -1954,4 +1954,16 @@ footer {
         display: flex;
         align-items: center;
     }
+}
+
+.logo-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    align-items: center;
+    transition: opacity 0.3s ease;
+}
+
+.logo-link:hover {
+    opacity: 0.9;
 } 
