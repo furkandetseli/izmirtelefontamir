@@ -6,39 +6,68 @@
     <title>İzmir Telefon Tamiri - Kapıdan Kapıya Mobil Servis</title>
     <meta name="description" content="İzmir'de evden telefon tamiri hizmeti. Cihazınızı evinizden alıp tamir ettikten sonra teslim ediyoruz.">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://unpkg.com/scrollreveal"></script>
 </head>
 <body>
-    <nav>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="glass-nav">
         <div class="nav-container">
             <div class="logo">
-                <span>İzmir</span>
-                <span>Telefon</span>
-                <span>Tamir</span>
+                <div class="logo-icon"><i class="fas fa-mobile-alt"></i></div>
+                <div class="logo-text">
+                    <span>İzmir</span>Telefon Tamir
+                </div>
             </div>
             <div class="nav-links">
-                <a href="#home">Ana Sayfa</a>
-                <a href="#services">Hizmetler</a>
-                <a href="#how">Nasıl Çalışıyoruz?</a>
-                <a href="#contact" class="contact-btn">İletişim</a>
+                <a href="#home" class="nav-link"><span>Ana Sayfa</span></a>
+                <a href="#services" class="nav-link"><span>Hizmetler</span></a>
+                <a href="#how" class="nav-link"><span>Süreç</span></a>
+                <a href="#contact" class="contact-btn hover-effect">İletişim</a>
+            </div>
+            <div class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
             </div>
         </div>
     </nav>
 
-    <header id="home">
+    <header id="home" class="parallax-section">
         <div class="hero">
-            <div class="hero-content">
-                <h1>Telefon Tamiri<br>Artık Çok Kolay</h1>
-                <p>Evinizden çıkmadan profesyonel telefon tamir hizmeti alın</p>
+            <div class="hero-content reveal-left">
+                <h1 class="gradient-text">Telefon Tamiri<br>Artık Çok Kolay</h1>
+                <p class="hero-subtitle">Evinizden çıkmadan profesyonel telefon tamir hizmeti alın</p>
                 <div class="hero-buttons">
-                    <a href="#contact" class="primary-btn">Hemen Ara</a>
-                    <a href="#how" class="secondary-btn">Nasıl Çalışıyoruz?</a>
+                    <a href="#contact" class="primary-btn hover-effect">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>Hemen Ara</span>
+                    </a>
+                    <a href="#how" class="secondary-btn hover-effect">
+                        <i class="fas fa-info-circle"></i>
+                        <span>Nasıl Çalışıyoruz?</span>
+                    </a>
                 </div>
             </div>
-            <div class="hero-image">
-                <img src="phone-repair.svg" alt="Telefon Tamiri">
+            <div class="hero-image reveal-right">
+                <div class="floating-image">
+                    <img src="phone-repair.svg" alt="Telefon Tamiri">
+                </div>
+                <div class="hero-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                </div>
             </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow"></div>
         </div>
     </header>
 
@@ -62,16 +91,25 @@
         </div>
     </section>
 
-    <section id="services">
-        <h2>Hizmetlerimiz</h2>
+    <section id="services" class="section-padding">
+        <div class="section-header reveal-up">
+            <h2 class="gradient-text">Hizmetlerimiz</h2>
+            <p class="section-subtitle">Profesyonel çözümler sunuyoruz</p>
+        </div>
         <div class="services-grid">
-            <div class="service-card">
+            <div class="service-card hover-float reveal-up" data-delay="200">
                 <div class="service-icon">
                     <i class="fas fa-mobile-alt"></i>
                 </div>
                 <h3>Ekran Değişimi</h3>
                 <p>Orijinal yedek parça garantisi</p>
-                <a href="#contact" class="service-btn">Detaylı Bilgi</a>
+                <div class="service-hover">
+                    <a href="#contact" class="service-btn">Detaylı Bilgi</a>
+                </div>
+                <div class="card-shapes">
+                    <div class="shape"></div>
+                    <div class="shape"></div>
+                </div>
             </div>
             <div class="service-card">
                 <div class="service-icon">
@@ -144,19 +182,47 @@
                         <p>İzmir'in Tüm İlçelerine Hizmet Veriyoruz</p>
                     </div>
                 </div>
-            </div>
-            <div class="contact-hours">
-                <h3>Çalışma Saatleri</h3>
-                <p>Hafta içi: 09:00 - 20:00</p>
-                <p>Hafta sonu: 10:00 - 18:00</p>
+                <div class="contact-hours">
+                    <h3>Çalışma Saatleri</h3>
+                    <p>Hafta içi: 09:00 - 20:00</p>
+                    <p>Hafta sonu: 10:00 - 18:00</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <footer>
+    <footer class="modern-footer">
         <div class="footer-content">
-            <p>&copy; 2024 İzmir Telefon Tamiri. Tüm hakları saklıdır.</p>
+            <div class="footer-wave">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                    <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+                </svg>
+            </div>
+            <div class="footer-content-inner">
+                <p>&copy; 2024 İzmir Telefon Tamiri. Tüm hakları saklıdır.</p>
+            </div>
         </div>
     </footer>
+
+    <script>
+        ScrollReveal().reveal('.reveal-up', {
+            duration: 1000,
+            distance: '50px',
+            origin: 'bottom',
+            interval: 200
+        });
+
+        ScrollReveal().reveal('.reveal-left', {
+            duration: 1000,
+            distance: '50px',
+            origin: 'left'
+        });
+
+        ScrollReveal().reveal('.reveal-right', {
+            duration: 1000,
+            distance: '50px',
+            origin: 'right'
+        });
+    </script>
 </body>
-</html> 
+</html>

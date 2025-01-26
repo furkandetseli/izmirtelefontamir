@@ -214,36 +214,108 @@ nav.scrolled {
     text-shadow: 0 0 1px rgba(66,133,244,0.3);
 }
 
-/* Mobil menü için düzenlemeler */
+/* Mobil Tasarım Optimizasyonu */
 @media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column; /* Dikey hizalama */
+        align-items: center; /* Ortala */
+        text-align: center; /* Metinleri ortala */
+    }
+
+    .logo {
+        justify-content: center; /* Logoyu ortala */
+        margin-bottom: 1rem; /* Logo altına boşluk ekle */
+        font-size: 1.5rem; /* Logo boyutunu ayarla */
+    }
+
     .nav-links {
-        display: none;
+        display: none; /* Mobilde varsayılan olarak gizle */
+        flex-direction: column;
+        width: 100%;
+        padding: 1rem 0;
+        background: white;
         position: absolute;
         top: 100%;
         left: 0;
-        width: 100%;
-        background: white;
-        padding: 1.5rem;
-        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-        flex-direction: column;
-        gap: 1rem;
-        backdrop-filter: blur(10px);
-        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
     }
 
     .nav-links.active {
-        display: flex;
+        display: flex; /* Menü açıldığında göster */
     }
 
     .nav-link {
         width: 100%;
         text-align: center;
-        padding: 1rem;
+        padding: 1rem 0;
     }
 
     .contact-btn {
-        width: calc(100% - 2rem);
-        margin: 0.5rem 1rem;
+        width: 100%;
+        margin-top: 0.5rem;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 6rem 2rem; /* Daha fazla üst boşluk */
+    }
+
+    .hero h1 {
+        font-size: 2.5rem; /* Daha küçük başlık */
+    }
+
+    .hero p {
+        font-size: 1.1rem; /* Daha küçük alt başlık */
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .primary-btn, .secondary-btn {
+        width: 100%; /* Butonlar tam genişlikte */
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr; /* Tek sütun */
+    }
+
+    .service-card {
+        width: 100%; /* Hizmet kartları tam genişlikte */
+    }
+
+    .timeline {
+        padding: 1rem 0; /* Daha az üst ve alt boşluk */
+    }
+
+    .timeline-item {
+        margin-bottom: 2rem; /* Daha az alt boşluk */
+    }
+
+    .contact-container {
+        flex-direction: column; /* Dikey hizalama */
+        align-items: center; /* Ortala */
+        padding: 0 1rem; /* Kenar boşlukları */
+    }
+
+    .contact-info {
+        width: 100%; /* Tam genişlikte */
+        text-align: center; /* Ortala */
+        padding: 1rem 0; /* Üst ve alt boşluk */
+    }
+
+    .contact-hours {
+        width: 100%; /* Tam genişlikte */
+        text-align: center; /* Ortala */
+        padding: 1rem 0; /* Üst ve alt boşluk */
+        margin-top: 1rem; /* Üstten boşluk ekle */
+    }
+
+    footer {
+        text-align: center; /* Ortala */
+        padding: 2rem 0; /* Daha fazla üst ve alt boşluk */
     }
 }
 
@@ -292,7 +364,9 @@ nav.scrolled {
 }
 
 .hero-content {
-    flex: 1;
+    margin-top: 100px; /* Üstten boşluk ekle */
+    position: relative;
+    z-index: 1;
     animation: fadeInUp 1s ease;
 }
 
@@ -456,45 +530,6 @@ nav.scrolled {
 @media (max-width: 1024px) {
     .hero h1 {
         font-size: 3.5rem;
-    }
-}
-
-@media (max-width: 768px) {
-    .nav-links {
-        display: none;
-    }
-
-    .hero {
-        flex-direction: column;
-        text-align: center;
-        padding-top: 8rem;
-    }
-
-    .hero h1 {
-        font-size: 3rem;
-    }
-
-    .hero p {
-        margin: 0 auto 2.5rem;
-    }
-
-    .hero-buttons {
-        justify-content: center;
-        flex-wrap: wrap;
-    }
-
-    .primary-btn, .secondary-btn {
-        width: 100%;
-        justify-content: center;
-        text-align: center;
-    }
-
-    .features {
-        grid-template-columns: 1fr;
-    }
-
-    .logo {
-        font-size: 1.2rem;
     }
 }
 
@@ -905,30 +940,61 @@ body {
         justify-content: center;
         flex-wrap: wrap;
     }
+
+    .hero-content {
+        margin-top: 80px; /* Mobilde daha az üstten boşluk */
+    }
 }
 
 /* Modern Footer */
 .modern-footer {
+    background: var(--background-alt);
+    padding: 2rem 0;
     position: relative;
-    background: var(--text);
-    color: white;
-    padding: 4rem 2rem 2rem;
     overflow: hidden;
+    text-align: center; /* Metinleri ortala */
+}
+
+.footer-content {
+    max-width: 1200px; /* Maksimum genişlik */
+    margin: 0 auto; /* Ortala */
+    padding: 0 1rem; /* Kenar boşlukları */
 }
 
 .footer-wave {
     position: absolute;
-    top: 0;
+    bottom: 100%; /* Dalga efekti için */
     left: 0;
     width: 100%;
+    height: 100px; /* Dalga yüksekliği */
     overflow: hidden;
-    line-height: 0;
+}
+
+.footer-wave svg {
+    width: 100%;
+    height: auto;
 }
 
 .footer-content-inner {
-    position: relative;
-    z-index: 1;
-    text-align: center;
+    position: relative; /* İçeriği dalga efektinin üstünde tut */
+    z-index: 1; /* Üstte görünmesi için */
+}
+
+.footer-content p {
+    color: var(--text-light);
+    margin: 0; /* Alt boşluğu kaldır */
+    font-size: 0.9rem; /* Yazı boyutunu ayarla */
+}
+
+/* Responsive Düzenlemeler */
+@media (max-width: 768px) {
+    .modern-footer {
+        padding: 1.5rem 0; /* Mobilde daha az üst ve alt boşluk */
+    }
+
+    .footer-content p {
+        font-size: 0.8rem; /* Mobilde daha küçük yazı boyutu */
+    }
 }
 
 /* Header bölümü */
@@ -1386,6 +1452,11 @@ nav {
         transform: translateX(-50%);
     }
 
+    .step {
+        left: 30px;
+        transform: translateX(-50%);
+    }
+
     .timeline-item:nth-child(odd) .timeline-content,
     .timeline-item:nth-child(even) .timeline-content {
         animation: fadeInRight 0.8s ease-out forwards;
@@ -1714,4 +1785,54 @@ footer {
 
 .contact-btn:hover {
     animation: linkPulse 1s infinite;
+}
+
+/* Modern Contact Container */
+.contact-container {
+    display: flex;
+    flex-direction: column; /* Dikey hizalama */
+    align-items: center; /* Ortala */
+    justify-content: center; /* Dikey olarak ortala */
+    padding: 2rem 1rem; /* Kenar boşlukları */
+    background: var(--background-alt); /* Arka plan rengi */
+    border-radius: 12px; /* Köşe yuvarlama */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Gölge efekti */
+    margin: 2rem auto; /* Üst ve alt boşluk, otomatik yan boşluk */
+    max-width: 600px; /* Maksimum genişlik */
+}
+
+/* İletişim Bilgileri */
+.contact-info {
+    width: 100%; /* Tam genişlikte */
+    text-align: center; /* Ortala */
+    margin-bottom: 1.5rem; /* Alt boşluk */
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column; /* Dikey hizalama */
+    align-items: center; /* Ortala */
+}
+
+/* İletişim Saatleri */
+.contact-hours {
+    width: 100%; /* Tam genişlikte */
+    text-align: center; /* Ortala */
+    padding: 1rem 0; /* Üst ve alt boşluk */
+    margin-top: 1rem; /* Üstten boşluk ekle */
+}
+
+/* Responsive Düzenlemeler */
+@media (max-width: 768px) {
+    .contact-container {
+        padding: 1.5rem 0.5rem; /* Mobilde daha az kenar boşluğu */
+    }
+
+    .contact-info {
+        font-size: 0.9rem; /* Mobilde daha küçük yazı boyutu */
+    }
+
+    .contact-hours {
+        font-size: 0.9rem; /* Mobilde daha küçük yazı boyutu */
+    }
 } 
