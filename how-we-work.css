@@ -50,7 +50,7 @@
     content: counter(step-counter);
     counter-increment: step-counter;
     position: absolute;
-    left: 1rem;
+    left: 0.5rem;
     top: 50%;
     transform: translateY(-50%);
     width: 32px;
