@@ -1055,18 +1055,6 @@ nav {
     margin-right: 4px;
 }
 
-.nav-links a {
-    text-decoration: none;
-    color: var(--text);
-    margin-left: 2rem;
-    font-weight: 500;
-    transition: color 0.3s ease;
-}
-
-.nav-links a:hover {
-    color: var(--primary);
-}
-
 .contact-btn {
     background: var(--primary);
     color: white !important;
@@ -1914,5 +1902,56 @@ footer {
     .logo-text,
     .logo-icon {
         font-size: 1rem;
+    }
+}
+
+/* Masaüstü arama butonu */
+.nav-call-btn {
+    background: var(--primary);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    margin-left: 15px;
+}
+
+.nav-call-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.nav-call-btn i {
+    font-size: 0.8rem;
+}
+
+/* Mobil arama butonu */
+.mobile-nav-call {
+    background: var(--primary);
+    color: white;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 12px;
+    margin-left: 10px;
+}
+
+/* Medya sorgusu */
+@media (max-width: 768px) {
+    .nav-call-btn {
+        display: none;
+    }
+
+    .mobile-nav-buttons {
+        display: flex;
+        align-items: center;
     }
 } 
