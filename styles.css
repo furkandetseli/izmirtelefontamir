@@ -1,3 +1,5 @@
+@import url('how-we-work.css');
+
 /* Modern Değişkenler */
 :root {
     --primary: #4285f4;
@@ -258,7 +260,7 @@ nav.scrolled {
     .hero {
         flex-direction: column;
         text-align: center;
-        padding: 6rem 2rem; /* Daha fazla üst boşluk */
+        padding: 4rem 2rem; /* Daha fazla üst boşluk */
     }
 
     .hero h1 {
@@ -364,10 +366,10 @@ nav.scrolled {
 }
 
 .hero-content {
-    margin-top: 100px; /* Üstten boşluk ekle */
-    position: relative;
-    z-index: 1;
-    animation: fadeInUp 1s ease;
+    text-align: center; /* Tüm içeriği ortala */
+    max-width: 800px; /* Maksimum genişlik */
+    margin: 0 auto; /* Sayfada ortala */
+    padding: 2rem 1rem;
 }
 
 .hero h1 {
@@ -735,11 +737,10 @@ body {
 }
 
 .hero-subtitle {
-    font-size: 1.25rem;
-    color: var(--text-light);
-    margin-bottom: 2rem;
-    opacity: 0;
-    animation: fadeInUp 1s ease forwards 0.5s;
+    font-size: 1.2rem;
+    color: #555;
+    margin: 1.5rem 0;
+    line-height: 1.6;
 }
 
 .floating-image {
@@ -929,7 +930,7 @@ body {
     .hero {
         flex-direction: column;
         text-align: center;
-        padding-top: 6rem;
+        padding-top: 12rem;
     }
 
     .gradient-text {
@@ -942,7 +943,13 @@ body {
     }
 
     .hero-content {
-        margin-top: 80px; /* Mobilde daha az üstten boşluk */
+        text-align: left; /* Mobilde sola yasla */
+        padding: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem; /* Mobilde yazı boyutunu küçült */
+        margin: 1rem 0;
     }
 }
 
@@ -1225,7 +1232,7 @@ nav {
 
 /* Services Section */
 #services {
-    padding: 6rem 2rem;
+    padding: 11rem 2rem;
 }
 
 #services h2 {
@@ -1303,7 +1310,7 @@ nav {
 
 /* Timeline Section */
 #how {
-    padding: 6rem 2rem;
+    padding: 2rem 2rem;
     background: var(--surface);
     position: relative;
     overflow: hidden;
@@ -1312,7 +1319,7 @@ nav {
 #how h2 {
     text-align: center;
     font-size: 2.5rem;
-    margin-bottom: 4rem;
+    margin-bottom: 1rem;
     background: linear-gradient(135deg, var(--text-dark) 0%, var(--primary) 100%);
     -webkit-background-clip: text;
     background-clip: text;
@@ -1465,7 +1472,7 @@ nav {
 
 /* Contact Section */
 #contact {
-    padding: 6rem 2rem;
+    padding: 1rem 1rem;
     background: white;
 }
 
@@ -1834,5 +1841,78 @@ footer {
 
     .contact-hours {
         font-size: 0.9rem; /* Mobilde daha küçük yazı boyutu */
+    }
+}
+
+.section-subtitle {
+    text-align: center; /* Metni ortala */
+    max-width: 800px; /* Maksimum genişlik */
+    margin: 0 auto 2rem; /* Üst: 0, Sağ-Sol: auto (ortalama için), Alt: 2rem */
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.6;
+    padding: 0 1rem;
+}
+
+/* Mobil görünüm için */
+@media (max-width: 768px) {
+    .section-subtitle {
+        text-align: center; /* Mobilde sola yasla */
+        margin-bottom: 1rem; /* Mobilde alt boşluğu azalt */
+        font-size: 1rem; /* Mobilde yazı boyutunu küçült */
+    }
+}
+
+/* Mobil nav butonları */
+.mobile-nav-buttons {
+    display: none;
+    gap: 25px;
+    align-items: center;
+}
+
+.mobile-nav-btn {
+    padding: 6px 4px;
+    background: transparent;
+    color: #000;
+    text-decoration: none;
+    font-size: 13px;
+    text-align: center;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: relative;
+}
+
+.mobile-nav-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #007bff;
+}
+
+/* Medya sorgusu */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .mobile-nav-buttons {
+        display: flex;
+    }
+
+    .nav-container {
+        padding: 15px 15px;
+        justify-content: space-between;
+    }
+
+    .logo-text,
+    .logo-icon {
+        font-size: 1rem;
     }
 } 
