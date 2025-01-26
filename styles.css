@@ -1962,8 +1962,14 @@ footer {
     display: flex;
     align-items: center;
     transition: opacity 0.3s ease;
+    border-bottom: none;
+    -webkit-tap-highlight-color: transparent;
 }
 
-.logo-link:hover {
-    opacity: 0.9;
+.logo-link:hover,
+.logo-link:focus,
+.logo-link:active {
+    text-decoration: none;
+    border-bottom: none;
+    outline: none;
 } 
