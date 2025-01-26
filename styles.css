@@ -1239,18 +1239,25 @@ nav {
 #how {
     padding: 6rem 2rem;
     background: var(--surface);
+    position: relative;
+    overflow: hidden;
 }
 
 #how h2 {
     text-align: center;
     font-size: 2.5rem;
-    margin-bottom: 3rem;
+    margin-bottom: 4rem;
+    background: linear-gradient(135deg, var(--text-dark) 0%, var(--primary) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
 
 .timeline {
-    max-width: 800px;
+    max-width: 1000px;
     margin: 0 auto;
     position: relative;
+    padding: 2rem 0;
 }
 
 .timeline::before {
@@ -1260,22 +1267,28 @@ nav {
     transform: translateX(-50%);
     width: 2px;
     height: 100%;
-    background: var(--primary);
+    background: linear-gradient(to bottom, 
+        rgba(66,133,244,0.1),
+        rgba(66,133,244,0.3),
+        rgba(66,133,244,0.1)
+    );
 }
 
 .timeline-item {
-    margin-bottom: 2rem;
+    margin-bottom: 3rem;
     position: relative;
+    width: 100%;
 }
 
 .timeline-content {
     background: white;
-    padding: 2rem;
-    border-radius: 20px;
-    box-shadow: var(--shadow);
-    width: calc(50% - 30px);
+    padding: 2rem 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    width: calc(50% - 50px);
     margin-left: auto;
     position: relative;
+    transition: all 0.3s ease;
 }
 
 .timeline-item:nth-child(odd) .timeline-content {
@@ -1285,18 +1298,98 @@ nav {
 
 .step {
     position: absolute;
-    width: 40px;
-    height: 40px;
-    background: var(--primary);
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     color: white;
-    font-weight: bold;
+    font-weight: 600;
+    font-size: 1.5rem;
     left: 50%;
     transform: translateX(-50%);
-    top: 20px;
+    top: -30px;
+    box-shadow: 0 5px 15px rgba(66,133,244,0.3);
+    border: 4px solid white;
+    transition: all 0.3s ease;
+}
+
+.timeline-content h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    color: var(--text-dark);
+}
+
+.timeline-content p {
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+/* Hover Efektleri */
+.timeline-content:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.timeline-content:hover .step {
+    transform: translateX(-50%) scale(1.1);
+    box-shadow: 0 8px 20px rgba(66,133,244,0.4);
+}
+
+/* Timeline Animasyonları */
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.timeline-item:nth-child(odd) .timeline-content {
+    animation: fadeInLeft 0.8s ease-out forwards;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+    animation: fadeInRight 0.8s ease-out forwards;
+}
+
+/* Responsive Düzenlemeler */
+@media (max-width: 768px) {
+    .timeline::before {
+        left: 30px;
+    }
+
+    .timeline-content {
+        width: calc(100% - 80px);
+        margin-left: 80px !important;
+    }
+
+    .step {
+        left: 30px;
+        transform: translateX(-50%);
+    }
+
+    .timeline-item:nth-child(odd) .timeline-content,
+    .timeline-item:nth-child(even) .timeline-content {
+        animation: fadeInRight 0.8s ease-out forwards;
+    }
 }
 
 /* Contact Section */
