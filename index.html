@@ -3,81 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>İzmir Telefon Tamiri - Kapıdan Kapıya Mobil Servis</title>
-    <meta name="description" content="İzmir'de evden telefon tamiri hizmeti. Cihazınızı evinizden alıp tamir ettikten sonra teslim ediyoruz.">
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <script src="https://unpkg.com/scrollreveal"></script>
+    <title>İzmir Telefon Tamir | Adresten Adrese Hizmet</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    
+    <!-- Ana CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="cursor"></div>
-    <div class="cursor-follower"></div>
-
+    <!-- Navigation -->
     <nav class="glass-nav">
         <div class="nav-container">
             <a href="index.html" class="logo-link">
-                <div class="logo">
-                    <div class="logo-icon"><i class="fas fa-mobile-alt"></i></div>
-                    <div class="logo-text">
-                        <span>İzmir</span> Telefon Tamir
-                    </div>
+                <div class="logo-icon">
+                    <i class="fas fa-tools"></i>
                 </div>
+                <span class="logo-text">İzmir Telefon Tamir</span>
             </a>
-            <!-- Masaüstü menü -->
+
+            <!-- Hamburger Menü Butonu -->
+            <button class="hamburger-btn" aria-label="Menüyü aç">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Masaüstü Menü -->
             <div class="nav-links">
-                <a href="index.html" class="nav-link"><span>Ana Sayfa</span></a>
-                <a href="nasil-calisiyoruz.html" class="nav-link"><span>Nasıl Çalışıyoruz?</span></a>
-                <a href="#contact" class="nav-call-btn">
+                <a href="index.html" class="nav-link active">Ana Sayfa</a>
+                <a href="kurumsal.html" class="nav-link">Kurumsal</a>
+                <a href="hizmetlerimiz.html" class="nav-link">Hizmetlerimiz</a>
+                <a href="nasil-calisiyoruz.html" class="nav-link">Nasıl Çalışıyoruz?</a>
+                <a href="#contact" class="nav-link">İletişim</a>
+                <a href="tel:+905411025956" class="nav-call-btn">
                     <i class="fas fa-phone"></i>
-                    <span>Bizi Ara</span>
+                    Hemen Ara
                 </a>
             </div>
-            <!-- Mobil butonlar -->
+
+            <!-- Mobil Menü -->
             <div class="mobile-nav-buttons">
-                <a href="index.html" class="mobile-nav-btn">Ana Sayfa</a>
+                <a href="index.html" class="mobile-nav-btn active">Ana Sayfa</a>
+                <a href="kurumsal.html" class="mobile-nav-btn">Kurumsal</a>
+                <a href="hizmetlerimiz.html" class="mobile-nav-btn">Hizmetler</a>
                 <a href="nasil-calisiyoruz.html" class="mobile-nav-btn">Nasıl Çalışıyoruz?</a>
-                <a href="#contact" class="mobile-nav-call">
+                <a href="#contact" class="mobile-nav-btn">İletişim</a>
+                <a href="tel:+905411025956" class="mobile-nav-call">
                     <i class="fas fa-phone"></i>
                 </a>
             </div>
         </div>
     </nav>
 
-    <header id="home" class="parallax-section">
-        <div class="hero">
-            <div class="hero-content reveal-left">
-                <h1 class="gradient-text">Telefon Tamiri<br>Artık Çok Kolay</h1>
-                <p class="hero-subtitle">Evinizden çıkmadan profesyonel telefon, tamir, bilgisayar ve televizyon tamir hizmeti alın</p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="primary-btn hover-effect">
-                        <i class="fas fa-phone-alt"></i>
-                        <span>Hemen Ara</span>
-                    </a>
-                    <a href="#how" class="secondary-btn hover-effect">
-                        <i class="fas fa-info-circle"></i>
-                        <span>Nasıl Çalışıyoruz?</span>
-                    </a>
-                </div>
-            </div>
-            <div class="hero-image reveal-right">
-                <div class="floating-image">
-                    <img src="phone-repair.svg" alt="Telefon Tamiri">
-                </div>
-                <div class="hero-shapes">
-                    <div class="shape shape-1"></div>
-                    <div class="shape shape-2"></div>
-                    <div class="shape shape-3"></div>
-                </div>
+    <!-- Hero Section -->
+    <section class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="assets/gif.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <h1>İzmir'in Her Yerine Teknik Servis Hizmeti</h1>
+            <p>Profesyonel ekibimizle adresten adrese teknik servis hizmeti sunuyoruz.</p>
+            <div class="container-buttons">
+                <a href="https://wa.me/905411025956" class="container-btn whatsapp-btn" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i>
+                    WhatsApp'tan Yazın
+                </a>
+                <a href="tel:+905411025956" class="container-btn call-btn">
+                    <i class="fas fa-phone"></i>
+                    Hemen Ara
+                </a>
+                <a href="#how" class="container-btn info-btn blue-btn">
+                    <i class="fas fa-info-circle"></i>
+                    Nasıl Çalışıyoruz?
+                </a>
             </div>
         </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-            <div class="arrow"></div>
-        </div>
-    </header>
+    </section>
 
     <section id="features">
         <div class="features-grid">
@@ -99,168 +107,292 @@
         </div>
     </section>
 
-    <section id="services" class="section-padding">
-        <div class="section-header reveal-up">
-            <h2 class="gradient-text">Hizmetlerimiz</h2>
-            <p class="section-subtitle">Profesyonel çözümler sunuyoruz</p>
-        </div>
+    <!-- Hizmetlerimiz Section -->
+    <section id="services" class="services-section">
+        <h2>Neler Tamir Ediyoruz?</h2>
+        <p class="section-subtitle">Uzman ekibimizle tüm elektronik cihazlarınızın tamir ve bakımını yapıyoruz.</p>
+        
+        <!-- Masaüstü Grid -->
         <div class="services-grid">
-            <div class="service-card hover-float reveal-up" data-delay="200">
+            <div class="service-card">
                 <div class="service-icon">
                     <i class="fas fa-mobile-alt"></i>
                 </div>
                 <h3>Telefon Tamiri</h3>
-                <p>Orijinal yedek parça garantisi</p>
-                <div class="service-hover">
-                    <a href="#contact" class="service-btn">Detaylı Bilgi</a>
-                </div>
+                <ul class="service-list">
+                    <li>Ekran Değişimi</li>
+                    <li>Batarya Değişimi</li>
+                    <li>Şarj Soketi</li>
+                    <li>Kamera Değişimi</li>
+                </ul>
+                <a href="tel:+905411025956" class="service-btn">
+                    <i class="fas fa-phone"></i>
+                    Hemen Ara
+                </a>
             </div>
-            <div class="service-card hover-float reveal-up" data-delay="300">
+
+            <div class="service-card">
                 <div class="service-icon">
-                    <i class="fas fa-tablet-alt"></i>
+                    <i class="fas fa-laptop"></i>
                 </div>
-                <h3>Tablet Tamiri</h3>
-                <p>Her marka tablet için servis</p>
-                <div class="service-hover">
-                    <a href="#contact" class="service-btn">Detaylı Bilgi</a>
-                </div>
+                <h3>Bilgisayar Tamiri</h3>
+                <ul class="service-list">
+                    <li>Format Atma</li>
+                    <li>Parça Değişimi</li>
+                    <li>Yazılım Sorunları</li>
+                    <li>Veri Kurtarma</li>
+                </ul>
+                <a href="tel:+905411025956" class="service-btn">
+                    <i class="fas fa-phone"></i>
+                    Hemen Ara
+                </a>
             </div>
-            <div class="service-card hover-float reveal-up" data-delay="400">
+
+            <div class="service-card">
                 <div class="service-icon">
                     <i class="fas fa-tv"></i>
                 </div>
                 <h3>TV Tamiri</h3>
-                <p>Smart TV ve LCD onarımı</p>
-                <div class="service-hover">
-                    <a href="#contact" class="service-btn">Detaylı Bilgi</a>
-                </div>
+                <ul class="service-list">
+                    <li>Panel Değişimi</li>
+                    <li>Anakart Tamiri</li>
+                    <li>Yazılım Güncelleme</li>
+                    <li>Ses Sistemi</li>
+                </ul>
+                <a href="tel:+905411025956" class="service-btn">
+                    <i class="fas fa-phone"></i>
+                    Hemen Ara
+                </a>
             </div>
-            <div class="service-card hover-float reveal-up" data-delay="500">
+
+            <div class="service-card">
                 <div class="service-icon">
                     <i class="fas fa-gamepad"></i>
                 </div>
                 <h3>Konsol Tamiri</h3>
-                <p>PS4, PS5 ve diğer konsollar</p>
-                <div class="service-hover">
-                    <a href="#contact" class="service-btn">Detaylı Bilgi</a>
-                </div>
+                <ul class="service-list">
+                    <li>PS4/PS5 Tamiri</li>
+                    <li>HDMI Portu</li>
+                    <li>Fan Temizliği</li>
+                    <li>Termal Macun</li>
+                </ul>
+                <a href="tel:+905411025956" class="service-btn">
+                    <i class="fas fa-phone"></i>
+                    Hemen Ara
+                </a>
             </div>
-            <div class="service-card hover-float reveal-up" data-delay="600">
+
+            <div class="service-card">
                 <div class="service-icon">
-                    <i class="fas fa-laptop"></i>
+                    <i class="fas fa-tablet-alt"></i>
                 </div>
-                <h3>PC Tamiri</h3>
-                <p>Masaüstü ve dizüstü bilgisayar</p>
-                <div class="service-hover">
-                    <a href="#contact" class="service-btn">Detaylı Bilgi</a>
+                <h3>Tablet Tamiri</h3>
+                <ul class="service-list">
+                    <li>Ekran Değişimi</li>
+                    <li>Şarj Soketi</li>
+                    <li>Batarya Değişimi</li>
+                    <li>Yazılım Sorunları</li>
+                </ul>
+                <a href="tel:+905411025956" class="service-btn">
+                    <i class="fas fa-phone"></i>
+                    Hemen Ara
+                </a>
+            </div>
+        </div>
+
+        <!-- Mobil Slider -->
+        <div class="swiper-container">
+            <div class="swiper-wrapper">
+                <!-- Telefon Tamiri -->
+                <div class="swiper-slide">
+                    <div class="service-slide">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Telefon Tamiri</h3>
+                        <ul>
+                            <li>Ekran Değişimi</li>
+                            <li>Batarya Değişimi</li>
+                            <li>Şarj Soketi</li>
+                            <li>Kamera Değişimi</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bilgisayar Tamiri -->
+                <div class="swiper-slide">
+                    <div class="service-slide">
+                        <i class="fas fa-laptop"></i>
+                        <h3>Bilgisayar Tamiri</h3>
+                        <ul>
+                            <li>Format Atma</li>
+                            <li>Parça Değişimi</li>
+                            <li>Yazılım Sorunları</li>
+                            <li>Veri Kurtarma</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- TV Tamiri -->
+                <div class="swiper-slide">
+                    <div class="service-slide">
+                        <i class="fas fa-tv"></i>
+                        <h3>TV Tamiri</h3>
+                        <ul>
+                            <li>Panel Değişimi</li>
+                            <li>Anakart Tamiri</li>
+                            <li>Yazılım Güncelleme</li>
+                            <li>Ses Sistemi</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Konsol Tamiri -->
+                <div class="swiper-slide">
+                    <div class="service-slide">
+                        <i class="fas fa-gamepad"></i>
+                        <h3>Konsol Tamiri</h3>
+                        <ul>
+                            <li>PS4/PS5 Tamiri</li>
+                            <li>HDMI Portu</li>
+                            <li>Fan Temizliği</li>
+                            <li>Termal Macun</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tablet Tamiri -->
+                <div class="swiper-slide">
+                    <div class="service-slide">
+                        <i class="fas fa-tablet-alt"></i>
+                        <h3>Tablet Tamiri</h3>
+                        <ul>
+                            <li>Ekran Değişimi</li>
+                            <li>Şarj Soketi</li>
+                            <li>Batarya Değişimi</li>
+                            <li>Yazılım Sorunları</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
-            <div class="service-card hover-float reveal-up" data-delay="700">
-                <div class="service-icon">
-                    <i class="fas fa-tools"></i>
-                </div>
-                <h3>Diğer Hizmetler</h3>
-                <p>Tüm elektronik cihaz tamiri</p>
-                <div class="service-hover">
-                    <a href="#contact" class="service-btn">Detaylı Bilgi</a>
-                </div>
-            </div>
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
         </div>
     </section>
 
+    <!-- How We Work Section -->
     <section id="how">
         <h2>Nasıl Çalışıyoruz?</h2>
         <div class="timeline">
             <div class="timeline-item">
                 <div class="timeline-content">
-                    <span class="step">1</span>
+                    <div class="step">1</div>
                     <h3>Bizi Arayın</h3>
-                    <p>7/24 müşteri hizmetlerimiz ile iletişime geçin</p>
+                    <p>Cihazınızla ilgili şikayetinizi bize iletin. Size tamir bedeli ve tamir süresini bildirelim.</p>
+                    <div class="timeline-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
                 </div>
             </div>
+            
             <div class="timeline-item">
                 <div class="timeline-content">
-                    <span class="step">2</span>
-                    <h3>Cihazı Alalım</h3>
-                    <p>Adresinizden cihazınızı teslim alalım</p>
+                    <div class="step">2</div>
+                    <h3>Konum Gönderin</h3>
+                    <p>Whatsapp üzerinden bize konumunuzu gönderin. Teknik ekibimiz gün içerisinde belirttiğiniz konumdan cihazınızı gelip teslim alalım.</p>
+                    <div class="timeline-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
                 </div>
             </div>
+
             <div class="timeline-item">
                 <div class="timeline-content">
-                    <span class="step">3</span>
-                    <h3>Tamir Edelim</h3>
-                    <p>Profesyonel ekibimiz ile tamiri gerçekleştirelim</p>
+                    <div class="step">3</div>
+                    <h3>Arıza Tespiti</h3>
+                    <p>Onayınızı aldıktan sonra cihazınızın tamiri profesyonel ekibimiz tarafından gerçekleştirilir.</p>
+                    <div class="timeline-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
                 </div>
             </div>
+
             <div class="timeline-item">
                 <div class="timeline-content">
-                    <span class="step">4</span>
-                    <h3>Teslim Edelim</h3>
-                    <p>Tamir edilen cihazınızı adresinize teslim edelim</p>
+                    <div class="step">4</div>
+                    <h3>Tamir Süreci</h3>
+                    <p>Tamiri tamamlanan cihazınız teknik ekibimiz tarafından adresinize teslim edilir.</p>
+                    <div class="timeline-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Önemli Notlar -->
+        <div class="process-notes">
+            <h2>Önemli Bilgiler</h2>
+            <div class="notes-grid">
+                <div class="note-card">
+                    <i class="fas fa-info-circle"></i>
+                    <h3>Arıza Tespit Ücreti</h3>
+                    <p>Tamirine onay vermediğiniz cihazlar için arıza tespit bedeli 500₺'dir.
+                        (Arıza tespit ücreti, hizmetlerimizden gerçekten faydalanmak isteyen müşterilerimize daha hızlı ve verimli hizmet sunmak amacıyla uygulanmaktadır. Bu ücret yalnızca hizmet alımından vazgeçen veya onarım işlemini yaptırmayan müşterilerimizden tahsil edilir. Onarım işlemi gerçekleştirildiğinde arıza tespit ücreti müşterilerimizden tahsil edilmez.)</p>
+                </div>
+                <div class="note-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Tamir Süresi</h3>
+                    <p>Cihazınızın tamiri genellikle gün içerisinde tamamlanır.</p>
                 </div>
             </div>
         </div>
     </section>
+    
+    <!-- Hızlı İletişim -->
+    <section class="quick-contact">
+        <div class="contact-card">
+            <h2>Hemen Bize Ulaşın</h2>
+            <p>Profesyonel ekibimiz sizin için hazır!</p>
+            <a href="tel:+905411025956" class="contact-btn">
+                <i class="fas fa-phone"></i>
+                Şimdi Ara
+            </a>
+            <a href="https://wa.me/905411025956" class="whatsapp-btn">
+                <i class="fab fa-whatsapp"></i>
+                WhatsApp'tan Yaz
+            </a>
+        </div>
+    </section>
 
+    <!-- Contact Section -->
     <section id="contact">
         <div class="contact-container">
             <div class="contact-info">
-                <h2>İletişime Geçin</h2>
+                <h2>İletişim</h2>
                 <div class="contact-details">
                     <div class="contact-item">
                         <i class="fas fa-phone"></i>
-                        <a href="tel:+905XXXXXXXXX">0555 555 55 55</a>
+                        <a href="tel:+905411025956">0541 102 59 56</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fab fa-whatsapp"></i>
-                        <a href="https://wa.me/905XXXXXXXXX">WhatsApp'tan Mesaj Gönder</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <p>İzmir'in Tüm İlçelerine Hizmet Veriyoruz</p>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:izmirtelefontamir@gmail.com">izmirtelefontamir@gmail.com</a>
                     </div>
                 </div>
-                <div class="contact-hours">
-                    <h3>Çalışma Saatleri</h3>
-                    <p>Hafta içi: 09:00 - 20:00</p>
-                    <p>Hafta sonu: 10:00 - 18:00</p>
-                </div>
+            </div>
+            <div class="contact-hours">
+                <h3>Çalışma Saatleri</h3>
+                <p>Hafta içi: 09:00 - 18:00</p>
+                <p>Cumartesi: 09:00 - 14:00</p>
             </div>
         </div>
     </section>
 
-    <footer class="modern-footer">
-        <div class="footer-content">
-            <div class="footer-wave">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-                    <path fill="#ffffff" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-                </svg>
-            </div>
-            <div class="footer-content-inner">
-                <p>&copy; 2024 İzmir Telefon Tamiri. Tüm hakları saklıdır.</p>
-            </div>
-        </div>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 İzmir Teknik Servis. Tüm hakları saklıdır.</p>
     </footer>
 
-    <script>
-        ScrollReveal().reveal('.reveal-up', {
-            duration: 1000,
-            distance: '50px',
-            origin: 'bottom',
-            interval: 200
-        });
-
-        ScrollReveal().reveal('.reveal-left', {
-            duration: 1000,
-            distance: '50px',
-            origin: 'left'
-        });
-
-        ScrollReveal().reveal('.reveal-right', {
-            duration: 1000,
-            distance: '50px',
-            origin: 'right'
-        });
-    </script>
+    <!-- JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
-</html>
+</html> 
