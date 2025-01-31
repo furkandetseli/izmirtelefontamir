@@ -1,37 +1,131 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
 
+    <!-- Ana Sayfa -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.00</priority>
+        <mobile:mobile/>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/search.svg</image:loc>
+            <image:title>İzmir Telefon Tamir Ana Sayfa</image:title>
+            <image:caption>İzmir'in güvenilir telefon tamir servisi</image:caption>
+            <image:geo_location>İzmir, Türkiye</image:geo_location>
+            <image:license>https://www.izmirtelefontamir.com/license.html</image:license>
+        </image:image>
+        <video:video>
+            <video:thumbnail_loc>https://www.izmirtelefontamir.com/assets/video-thumb.jpg</video:thumbnail_loc>
+            <video:title>İzmir Telefon Tamir Tanıtım</video:title>
+            <video:description>İzmir'de profesyonel telefon tamir hizmetleri</video:description>
+            <video:content_loc>https://www.izmirtelefontamir.com/assets/gif.mp4</video:content_loc>
+            <video:duration>120</video:duration>
+            <video:rating>4.8</video:rating>
+            <video:view_count>1000</video:view_count>
+            <video:publication_date>2024-02-14T10:30:00+00:00</video:publication_date>
+            <video:family_friendly>yes</video:family_friendly>
+            <video:restriction relationship="allow">TR</video:restriction>
+            <video:platform relationship="allow">web mobile</video:platform>
+            <video:live>no</video:live>
+        </video:video>
+    </url>
 
-<url>
-  <loc>https://www.izmirtelefontamir.com/</loc>
-  <lastmod>2025-01-30T14:50:20+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://www.izmirtelefontamir.com/index.html</loc>
-  <lastmod>2025-01-30T14:50:20+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.izmirtelefontamir.com/kurumsal.html</loc>
-  <lastmod>2025-01-30T14:50:20+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.izmirtelefontamir.com/hizmetlerimiz.html</loc>
-  <lastmod>2025-01-30T14:50:20+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.izmirtelefontamir.com/nasil-calisiyoruz.html</loc>
-  <lastmod>2025-01-30T14:50:20+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
+    <!-- Kurumsal Sayfa -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/kurumsal.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+        <mobile:mobile/>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/dukkan.jpg</image:loc>
+            <image:title>İzmir Telefon Tamir Dükkanı</image:title>
+            <image:caption>Karşıyaka'daki teknik servis merkezimiz</image:caption>
+            <image:geo_location>Karşıyaka, İzmir</image:geo_location>
+            <image:license>https://www.izmirtelefontamir.com/license.html</image:license>
+        </image:image>
+        <news:news>
+            <news:publication>
+                <news:name>İzmir Telefon Tamir Kurumsal</news:name>
+                <news:language>tr</news:language>
+            </news:publication>
+            <news:publication_date>2024-02-14T10:30:00+00:00</news:publication_date>
+            <news:title>Yeni Şubemiz Bornova'da Açıldı</news:title>
+        </news:news>
+    </url>
 
+    <!-- Hizmetlerimiz Sayfa -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/hizmetlerimiz.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+        <mobile:mobile/>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/1.jpg</image:loc>
+            <image:title>Telefon Tamir Hizmetleri</image:title>
+            <image:caption>Profesyonel telefon, tablet ve bilgisayar tamiri</image:caption>
+            <image:geo_location>Karşıyaka, İzmir</image:geo_location>
+            <image:license>https://www.izmirtelefontamir.com/license.html</image:license>
+        </image:image>
+        <news:news>
+            <news:publication>
+                <news:name>İzmir Telefon Tamir Blog</news:name>
+                <news:language>tr</news:language>
+            </news:publication>
+            <news:publication_date>2024-02-14T10:30:00+00:00</news:publication_date>
+            <news:title>Yeni Hizmetlerimiz: PS5 ve Xbox Tamiri</news:title>
+        </news:news>
+    </url>
+
+    <!-- Nasıl Çalışıyoruz Sayfa -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/nasil-calisiyoruz.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+        <mobile:mobile/>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/nasil.jpg</image:loc>
+            <image:title>Çalışma Sistemimiz</image:title>
+            <image:caption>Adım adım tamir sürecimiz</image:caption>
+            <image:geo_location>İzmir, Türkiye</image:geo_location>
+            <image:license>https://www.izmirtelefontamir.com/license.html</image:license>
+        </image:image>
+    </url>
+
+    <!-- Blog Kategorileri -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/blog/telefon-tamiri/</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.70</priority>
+        <mobile:mobile/>
+    </url>
+
+    <url>
+        <loc>https://www.izmirtelefontamir.com/blog/tablet-tamiri/</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.70</priority>
+        <mobile:mobile/>
+    </url>
+
+    <!-- 404 Hata Sayfası -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/404.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.10</priority>
+        <mobile:mobile/>
+    </url>
 
 </urlset>
