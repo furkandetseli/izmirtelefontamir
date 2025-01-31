@@ -44,4 +44,15 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         }
     });
+});
+
+// Form submit eventi için
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    // Form işlemleri burada
+    
+    // Başarılı gönderim sonrası dönüşüm takibi
+    gtag('event', 'conversion', {
+        'send_to': 'AW-16840487881/ZdFrCO74mZcaEMnnld4-'
+    });
 }); 
