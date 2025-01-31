@@ -1,0 +1,5 @@
+defaults:
+  - scope:
+      path: "sitemap.xml"
+    values:
+      layout: null 
