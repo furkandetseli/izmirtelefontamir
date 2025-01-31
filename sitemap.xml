@@ -3,10 +3,6 @@
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
-        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
-        xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml"
-        xmlns:local="http://www.google.com/schemas/sitemap-local/1.0"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
@@ -16,28 +12,10 @@
         <lastmod>2024-02-14T10:30:00+00:00</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.00</priority>
-        <mobile:mobile type="responsive"/>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://www.izmirtelefontamir.com/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.izmirtelefontamir.com/en/"/>
-        <local:business>
-            <local:name>İzmir Telefon Tamir</local:name>
-            <local:address>Fikri Altay Mahallesi, Erdoğan Akkaya Sokak No:29/A, Karşıyaka</local:address>
-            <local:phone>+905411025956</local:phone>
-            <local:rating>4.8</local:rating>
-            <local:price_range>₺₺</local:price_range>
-            <local:opening_hours>Mo-Fr 09:00-20:00</local:opening_hours>
-            <local:payment_accepted>Cash, Credit Card</local:payment_accepted>
-            <local:service_area>İzmir</local:service_area>
-        </local:business>
         <image:image>
             <image:loc>https://www.izmirtelefontamir.com/assets/search.svg</image:loc>
             <image:title>İzmir Telefon Tamir Ana Sayfa</image:title>
             <image:caption>İzmir'in güvenilir telefon tamir servisi</image:caption>
-            <image:geo_location>İzmir, Türkiye</image:geo_location>
-            <image:license>https://www.izmirtelefontamir.com/license.html</image:license>
-            <image:rating>4.8</image:rating>
-            <image:view_count>5000</image:view_count>
-            <image:category>Teknik Servis</image:category>
         </image:image>
         <video:video>
             <video:thumbnail_loc>https://www.izmirtelefontamir.com/assets/video-thumb.jpg</video:thumbnail_loc>
@@ -45,158 +23,55 @@
             <video:description>İzmir'de profesyonel telefon tamir hizmetleri</video:description>
             <video:content_loc>https://www.izmirtelefontamir.com/assets/gif.mp4</video:content_loc>
             <video:duration>120</video:duration>
-            <video:rating>4.8</video:rating>
-            <video:view_count>1000</video:view_count>
-            <video:publication_date>2024-02-14T10:30:00+00:00</video:publication_date>
             <video:family_friendly>yes</video:family_friendly>
-            <video:restriction relationship="allow">TR</video:restriction>
-            <video:platform relationship="allow">web mobile</video:platform>
-            <video:live>no</video:live>
-            <video:requires_subscription>no</video:requires_subscription>
-            <video:uploader info="https://www.izmirtelefontamir.com/about">İzmir Telefon Tamir</video:uploader>
-            <video:price currency="TRY">0</video:price>
-            <video:category>Teknik Servis</video:category>
-            <video:tag>telefon tamiri</video:tag>
-            <video:tag>izmir teknik servis</video:tag>
         </video:video>
     </url>
 
-    <!-- Kurumsal Sayfa -->
-    <url>
-        <loc>https://www.izmirtelefontamir.com/kurumsal.html</loc>
-        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.80</priority>
-        <mobile:mobile/>
-        <image:image>
-            <image:loc>https://www.izmirtelefontamir.com/assets/dukkan.jpg</image:loc>
-            <image:title>İzmir Telefon Tamir Dükkanı</image:title>
-            <image:caption>Karşıyaka'daki teknik servis merkezimiz</image:caption>
-            <image:geo_location>Karşıyaka, İzmir</image:geo_location>
-            <image:license>https://www.izmirtelefontamir.com/license.html</image:license>
-        </image:image>
-        <news:news>
-            <news:publication>
-                <news:name>İzmir Telefon Tamir Kurumsal</news:name>
-                <news:language>tr</news:language>
-            </news:publication>
-            <news:publication_date>2024-02-14T10:30:00+00:00</news:publication_date>
-            <news:title>Yeni Şubemiz Bornova'da Açıldı</news:title>
-        </news:news>
-    </url>
-
-    <!-- Hizmetlerimiz Sayfası -->
+    <!-- Hizmetlerimiz -->
     <url>
         <loc>https://www.izmirtelefontamir.com/hizmetlerimiz.html</loc>
         <lastmod>2024-02-14T10:30:00+00:00</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.90</priority>
-        <mobile:mobile type="responsive"/>
-        <xhtml:link rel="alternate" hreflang="tr" href="https://www.izmirtelefontamir.com/hizmetlerimiz.html"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://www.izmirtelefontamir.com/en/services.html"/>
-        <local:service>
-            <local:service_name>Telefon Tamiri</local:service_name>
-            <local:price_range>₺100-₺1000</local:price_range>
-            <local:service_area>İzmir</local:service_area>
-            <local:service_type>Teknik Servis</local:service_type>
-            <local:availability>Mo-Sa</local:availability>
-        </local:service>
         <image:image>
             <image:loc>https://www.izmirtelefontamir.com/assets/1.jpg</image:loc>
             <image:title>Telefon Tamir Hizmetleri</image:title>
             <image:caption>Profesyonel telefon, tablet ve bilgisayar tamiri</image:caption>
-            <image:geo_location>Karşıyaka, İzmir</image:geo_location>
-            <image:license>https://www.izmirtelefontamir.com/license.html</image:license>
         </image:image>
-        <news:news>
-            <news:publication>
-                <news:name>İzmir Telefon Tamir Blog</news:name>
-                <news:language>tr</news:language>
-            </news:publication>
-            <news:publication_date>2024-02-14T10:30:00+00:00</news:publication_date>
-            <news:title>Yeni Hizmetlerimiz: PS5 ve Xbox Tamiri</news:title>
-        </news:news>
     </url>
 
-    <!-- Nasıl Çalışıyoruz Sayfa -->
+    <!-- Kurumsal -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/kurumsal.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.80</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/dukkan.jpg</image:loc>
+            <image:title>İzmir Telefon Tamir Dükkanı</image:title>
+            <image:caption>Karşıyaka'daki teknik servis merkezimiz</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Nasıl Çalışıyoruz -->
     <url>
         <loc>https://www.izmirtelefontamir.com/nasil-calisiyoruz.html</loc>
         <lastmod>2024-02-14T10:30:00+00:00</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
-        <mobile:mobile/>
         <image:image>
             <image:loc>https://www.izmirtelefontamir.com/assets/nasil.jpg</image:loc>
             <image:title>Çalışma Sistemimiz</image:title>
             <image:caption>Adım adım tamir sürecimiz</image:caption>
-            <image:geo_location>İzmir, Türkiye</image:geo_location>
-            <image:license>https://www.izmirtelefontamir.com/license.html</image:license>
         </image:image>
     </url>
 
-    <!-- Blog Kategorileri ve Alt Sayfalar -->
-    <url>
-        <loc>https://www.izmirtelefontamir.com/blog/</loc>
-        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.80</priority>
-        <news:news>
-            <news:publication>
-                <news:name>İzmir Telefon Tamir Blog</news:name>
-                <news:language>tr</news:language>
-            </news:publication>
-            <news:publication_date>2024-02-14T10:30:00+00:00</news:publication_date>
-            <news:title>Telefon Tamiri İpuçları</news:title>
-            <news:keywords>telefon tamiri, ekran değişimi, batarya değişimi</news:keywords>
-            <news:stock_tickers>TECH:REPAIR</news:stock_tickers>
-            <news:genres>Blog, Teknik</news:genres>
-        </news:news>
-    </url>
-
-    <url>
-        <loc>https://www.izmirtelefontamir.com/blog/tablet-tamiri/</loc>
-        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.70</priority>
-        <mobile:mobile/>
-    </url>
-
-    <!-- 404 Hata Sayfası -->
+    <!-- 404 Sayfası -->
     <url>
         <loc>https://www.izmirtelefontamir.com/404.html</loc>
         <lastmod>2024-02-14T10:30:00+00:00</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.10</priority>
-        <mobile:mobile/>
-    </url>
-
-    <!-- Servis Bölgeleri -->
-    <url>
-        <loc>https://www.izmirtelefontamir.com/servis-bolgeleri/karsiyaka</loc>
-        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.70</priority>
-        <local:location>
-            <local:name>İzmir Telefon Tamir Karşıyaka</local:name>
-            <local:address>Karşıyaka, İzmir</local:address>
-            <local:geo>38.457326,27.125673</local:geo>
-            <local:service_radius>5km</local:service_radius>
-        </local:location>
-    </url>
-
-    <!-- Özel Kampanyalar -->
-    <url>
-        <loc>https://www.izmirtelefontamir.com/kampanyalar</loc>
-        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
-        <local:promotion>
-            <local:title>Ekran Değişimi Kampanyası</local:title>
-            <local:description>Tüm iPhone modellerinde ekran değişimi %20 indirimli</local:description>
-            <local:valid_from>2024-02-14</local:valid_from>
-            <local:valid_to>2024-03-14</local:valid_to>
-            <local:discount>20%</local:discount>
-        </local:promotion>
     </url>
 
 </urlset>
