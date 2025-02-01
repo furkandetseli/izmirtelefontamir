@@ -104,21 +104,86 @@ body {
     background: rgba(66,133,244,0.08);
 }
 
+/* Nav Call Button */
 .nav-call-btn {
-    background: var(--primary);
-    color: white;
-    padding: 0.8rem 1.5rem;
-    border-radius: 25px;
-    text-decoration: none;
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
-    transition: all 0.3s ease;
+    justify-content: center;
+    padding: 16px 32px;
+    border-radius: 100px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.6px;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(66, 133, 244, 0.25);
+    cursor: pointer;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    min-width: 140px;
+    gap: 12px;
+    z-index: 1;
+    background: rgba(66, 133, 244, 0.15);
+    color: var(--primary);
+    box-shadow: 0 8px 32px rgba(66, 133, 244, 0.15);
 }
 
 .nav-call-btn:hover {
-    background: var(--primary-dark);
-    transform: translateY(-2px);
+    background: rgba(66, 133, 244, 0.25);
+    border-color: rgba(66, 133, 244, 0.5);
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 12px 40px rgba(66, 133, 244, 0.25);
+    letter-spacing: 1px;
+    color: var(--primary-dark);
+}
+
+.nav-call-btn i {
+    font-size: 18px;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-call-btn:hover i {
+    transform: translateX(-4px) scale(1.2) rotate(-10deg);
+}
+
+/* Neon Glow Effect */
+.nav-call-btn::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 100px;
+    background: rgba(66, 133, 244, 0.3);
+    z-index: -1;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity: 0;
+    filter: blur(15px);
+}
+
+.nav-call-btn:hover::after {
+    opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-call-btn {
+        padding: 16px 32px;
+        font-size: 16px;
+        min-width: 130px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-call-btn {
+        width: auto;
+        margin: 5px;
+        padding: 16px 32px;
+        min-width: 120px;
+    }
 }
 
 /* Hero Section */
@@ -173,68 +238,94 @@ body {
     padding: 0 2rem;
 }
 
-.container-buttons {
-    margin-top: 2rem;
-    display: flex;
-    gap: 1rem;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    width: 100%;
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 0 1rem;
-}
-
+/* Container Buttons */
 .container-btn {
-    padding: 1rem 2rem;
-    border-radius: 50px;
-    text-decoration: none;
-    font-weight: 500;
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 0.8rem;
-    transition: all 0.3s ease;
-    min-width: 220px;
     justify-content: center;
-    margin: 0.5rem auto;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    font-size: 1rem;
-    color: white;
+    padding: 12px 28px;  /* Daha kompakt padding */
+    border-radius: 50px;  /* Biraz daha az yuvarlak */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;     /* Daha küçük font */
+    letter-spacing: 0.3px; /* Daha az letter spacing */
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    min-width: 160px;    /* Daha dar minimum genişlik */
+    gap: 8px;           /* Daha az boşluk */
+    z-index: 1;
 }
 
+/* Call Button */
 .call-btn {
-    background: var(--primary);
-    box-shadow: 0 4px 15px rgba(66,133,244,0.2);
+    background: rgba(66, 133, 244, 0.12);  /* Daha az opak */
+    color: white;
+    box-shadow: 0 4px 20px rgba(66, 133, 244, 0.2); /* Daha az gölge */
 }
 
-.whatsapp-btn {
-    background: #25D366 !important;
-    box-shadow: 0 4px 15px rgba(66,133,244,0.2);
-}
-
-.blue-btn {
-    background: var(--primary);
-    box-shadow: 0 4px 15px rgba(66,133,244,0.2);
-}
-
-.container-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
-}
-
-/* Buton hover efektleri */
 .call-btn:hover {
-    background: var(--primary-dark);
+    background: rgba(66, 133, 244, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-2px) scale(1.01); /* Daha az scale efekti */
+    box-shadow: 0 6px 25px rgba(66, 133, 244, 0.25);
+    letter-spacing: 0.5px; /* Daha az letter spacing artışı */
 }
 
-.whatsapp-btn:hover {
-    background: #22c35e !important;
+/* Info Button */
+.info-btn {
+    background: rgba(255, 255, 255, 0.06);
+    color: white;
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.15);
 }
 
-.blue-btn:hover {
-    background: var(--primary-dark);
+.info-btn:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px) scale(1.01);
+    box-shadow: 0 6px 25px rgba(255, 255, 255, 0.2);
+    letter-spacing: 0.5px;
+}
+
+/* Icon Animation */
+.container-btn i {
+    font-size: 16px;  /* Daha küçük ikon */
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.container-btn:hover i {
+    transform: translateX(-2px) scale(1.1) rotate(-5deg); /* Daha az hareket */
+}
+
+/* Text Animation */
+.container-btn span {
+    display: inline-block;
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.container-btn:hover span {
+    transform: translateX(2px); /* Daha az hareket */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container-btn {
+        padding: 10px 24px;
+        font-size: 14px;
+        min-width: 140px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container-btn {
+        width: 100%;
+        margin: 4px 0;
+        padding: 10px 24px;
+    }
 }
 
 /* Services Section */
@@ -369,7 +460,7 @@ footer {
         font-size: 2.5rem;
     }
 
-    .container-buttons {
+    .container-btn {
         flex-direction: column;
         width: 100%;
         max-width: 280px;
@@ -1616,7 +1707,107 @@ h2 {
 
 /* Küçük ekranlar için ek düzenleme */
 @media (max-width: 480px) {
-    .container-buttons {
+    .container-btn {
         max-width: 260px;
+    }
+}
+
+/* Contact Form Container Responsive Styles */
+@media (max-width: 768px) {
+    .contact-form-container {
+        width: 90%;
+        max-width: 100%;
+        margin: 20px auto;
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .contact-form-container h2 {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+
+    .contact-form-container p {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 10px;
+        margin-bottom: 15px;
+        font-size: 0.9rem;
+    }
+
+    .contact-form textarea {
+        min-height: 100px;
+    }
+
+    .contact-form button {
+        padding: 12px 24px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Daha küçük ekranlar için ek düzenlemeler */
+@media (max-width: 480px) {
+    .contact-form-container {
+        width: 95%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    .contact-form-container h2 {
+        font-size: 1.3rem;
+    }
+
+    .contact-form-container p {
+        font-size: 0.85rem;
+        margin-bottom: 15px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 8px;
+        margin-bottom: 12px;
+        font-size: 0.85rem;
+    }
+
+    .contact-form textarea {
+        min-height: 80px;
+    }
+
+    .contact-form button {
+        width: 100%;
+        padding: 10px 20px;
+    }
+
+    /* Form grid düzeni için düzenleme */
+    .form-grid {
+        display: block;
+    }
+
+    .form-grid > div {
+        margin-bottom: 12px;
+    }
+}
+
+/* iPhone SE gibi çok küçük ekranlar için */
+@media (max-width: 320px) {
+    .contact-form-container {
+        width: 100%;
+        padding: 12px;
+        margin: 10px auto;
+        border-radius: 10px;
+    }
+
+    .contact-form-container h2 {
+        font-size: 1.2rem;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        padding: 8px;
+        margin-bottom: 10px;
     }
 } 
