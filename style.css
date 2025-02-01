@@ -1840,3 +1840,112 @@ h2 {
         margin-bottom: 10px;
     }
 } 
+/* How Section Responsive Styles */
+@media (max-width: 768px) {
+    #how {
+        padding: 40px 20px;
+    }
+
+    .how-container {
+        gap: 30px;
+    }
+
+    .how-card {
+        padding: 20px;
+        min-height: auto;
+        width: calc(100% - 20px); /* Kenarlardan 10px boşluk */
+        margin: 0 10px;
+    }
+
+    .how-card h3 {
+        font-size: 1.3rem;
+        margin-bottom: 12px;
+    }
+
+    .how-card p {
+        font-size: 0.95rem;
+        line-height: 1.5;
+    }
+
+    .how-icon {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 15px;
+    }
+
+    .how-icon i {
+        font-size: 24px;
+    }
+}
+
+/* Daha küçük ekranlar için ek düzenlemeler */
+@media (max-width: 480px) {
+    #how {
+        padding: 30px 15px;
+    }
+
+    .how-container {
+        gap: 20px;
+    }
+
+    .how-card {
+        padding: 15px;
+        margin: 0 5px;
+        width: calc(100% - 10px); /* Kenarlardan 5px boşluk */
+    }
+
+    .how-card h3 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+    }
+
+    .how-card p {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+
+    .how-icon {
+        width: 45px;
+        height: 45px;
+        margin-bottom: 12px;
+    }
+
+    .how-icon i {
+        font-size: 20px;
+    }
+}
+
+/* iPhone SE gibi çok küçük ekranlar için */
+@media (max-width: 320px) {
+    #how {
+        padding: 25px 10px;
+    }
+
+    .how-container {
+        gap: 15px;
+    }
+
+    .how-card {
+        padding: 12px;
+        margin: 0 3px;
+        width: calc(100% - 6px);
+    }
+
+    .how-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .how-card p {
+        font-size: 0.85rem;
+    }
+
+    .how-icon {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 10px;
+    }
+
+    .how-icon i {
+        font-size: 18px;
+    }
+}
