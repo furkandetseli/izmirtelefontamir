@@ -26,9 +26,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Swiper Initialization
     const swiper = new Swiper('.swiper-container', {
-        slidesPerView: 1,
-        spaceBetween: 20,
+        slidesPerView: 'auto',
         centeredSlides: true,
+        spaceBetween: 20,
         loop: true,
         autoplay: {
             delay: 3000,
@@ -38,13 +38,11 @@ document.addEventListener('DOMContentLoaded', function() {
             el: '.swiper-pagination',
             clickable: true,
         },
-        breakpoints: {
-            // 768px ve üzeri için
-            768: {
-                slidesPerView: 1,
-                spaceBetween: 30,
-            }
-        }
+        on: {
+            init: function () {
+                document.querySelector('.swiper-container').style.visibility = 'visible';
+            },
+        },
     });
 });
 
