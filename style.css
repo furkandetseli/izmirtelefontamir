@@ -29,7 +29,7 @@ body {
     background: var(--background);
 }
 .logo-image {
-    height: clamp(40px, 5vw, 80px); /* Minimum 40px, maksimum 80px, ekran genişliğine göre ölçeklenir */
+    height: clamp(50px, 6vw, 90px); /* Biraz daha büyük başlangıç değerleri */
     width: auto;
     object-fit: contain;
 }
@@ -37,13 +37,13 @@ body {
 /* Mobil cihazlar için ek düzenleme */
 @media (max-width: 768px) {
     .logo-image {
-        height: clamp(50px, 7vw, 80px); /* Mobilde biraz daha küçük */
+        height: clamp(45px, 5vw, 70px); /* Tablet boyutu için orta değer */
     }
 }
 
 @media (max-width: 480px) {
     .logo-image {
-        height: clamp(65px, 3.5vw, 50px); /* Çok küçük ekranlarda daha da küçük */
+        height: clamp(40px, 4vw, 55px); /* Mobil için daha kompakt */
     }
 }
 /* Glass Nav */
