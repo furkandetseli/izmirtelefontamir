@@ -391,7 +391,7 @@ body {
     color: #1a1a1a;
     margin-bottom: 1.2rem;
     font-weight: 700;
-    background: linear-gradient(45deg, #2196F3, #1976D2);
+    background: linear-gradient(45deg, #1976D2, #1673d1);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -406,7 +406,7 @@ body {
 .service-detail-btn {
     margin-top: 1.5rem;
     padding: 1rem 2rem;
-    background: #2196F3;
+    background: #1976D2;
     color: #fff;
     text-decoration: none;
     border-radius: 50px;
