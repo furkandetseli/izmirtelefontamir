@@ -24,23 +24,25 @@ document.addEventListener('DOMContentLoaded', function() {
         link.style.setProperty('--i', index);
     });
 
-    // Swiper Slider İnicializasyonu
+    // Swiper Initialization
     const swiper = new Swiper('.swiper-container', {
         slidesPerView: 1,
-        spaceBetween: 30,
+        spaceBetween: 20,
+        centeredSlides: true,
         loop: true,
+        autoplay: {
+            delay: 3000,
+            disableOnInteraction: false,
+        },
         pagination: {
             el: '.swiper-pagination',
             clickable: true,
         },
-        autoplay: {
-            delay: 5000,
-            disableOnInteraction: false,
-        },
         breakpoints: {
-            480: {
-                slidesPerView: 2,
-                spaceBetween: 20
+            // 768px ve üzeri için
+            768: {
+                slidesPerView: 1,
+                spaceBetween: 30,
             }
         }
     });
