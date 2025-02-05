@@ -37,7 +37,7 @@ body {
 /* Mobil cihazlar için ek düzenleme */
 @media (max-width: 768px) {
     .logo-image {
-        height: clamp(50px, 7vw, 80px); /* Mobilde biraz daha küçük */
+        height: clamp(20px, 5vw, 50px); /* Mobilde biraz daha küçük */
     }
 }
 

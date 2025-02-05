@@ -74,4 +74,146 @@
         <priority>0.10</priority>
     </url>
 
+    <!-- Telefon Tamiri Sayfası -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/telefon-tamiri.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/telefon-tamiri.jpg</image:loc>
+            <image:title>İzmir Telefon Tamiri</image:title>
+            <image:caption>iPhone ve Android telefon tamiri, ekran ve batarya değişimi</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Tablet Tamiri Sayfası -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/tablet-tamiri.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/tablet-tamiri.jpg</image:loc>
+            <image:title>İzmir Tablet Tamiri</image:title>
+            <image:caption>iPad ve Android tablet tamiri, ekran ve batarya değişimi</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Bilgisayar Tamiri Sayfası -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/bilgisayar-tamiri.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/bilgisayar-tamiri.jpg</image:loc>
+            <image:title>İzmir Bilgisayar Tamiri</image:title>
+            <image:caption>Laptop ve masaüstü bilgisayar tamiri, format atma</image:caption>
+        </image:image>
+    </url>
+
+    <!-- PlayStation Tamiri Sayfası -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/playstation-tamiri.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.80</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/playstation-tamiri.jpg</image:loc>
+            <image:title>İzmir PlayStation Tamiri</image:title>
+            <image:caption>PS3, PS4 ve PS5 tamiri, HDMI portu değişimi</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Televizyon Tamiri Sayfası -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/televizyon-tamiri.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.80</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/televizyon-tamiri.jpg</image:loc>
+            <image:title>İzmir Televizyon Tamiri</image:title>
+            <image:caption>LED, LCD ve OLED TV tamiri, panel değişimi</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Yazıcı Tamiri Sayfası -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/yazici-tamiri.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.80</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/yazici-tamiri.jpg</image:loc>
+            <image:title>İzmir Yazıcı Tamiri</image:title>
+            <image:caption>Lazer ve mürekkep püskürtmeli yazıcı tamiri</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Bölge Bazlı Hizmet Sayfaları -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/karsiyaka-telefon-tamiri.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/karsiyaka-telefon-tamiri.jpg</image:loc>
+            <image:title>Karşıyaka Telefon Tamiri</image:title>
+            <image:caption>Karşıyaka'da profesyonel telefon, tablet ve bilgisayar tamiri</image:caption>
+        </image:image>
+    </url>
+
+    <url>
+        <loc>https://www.izmirtelefontamir.com/bostanli-telefon-tamiri.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/bostanli-telefon-tamiri.jpg</image:loc>
+            <image:title>Bostanlı Telefon Tamiri</image:title>
+            <image:caption>Bostanlı'da yerinde telefon tamiri ve teknik servis hizmetleri</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Marka Bazlı Hizmet Sayfaları -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/iphone-tamiri-izmir.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/iphone-tamiri.jpg</image:loc>
+            <image:title>İzmir iPhone Tamiri</image:title>
+            <image:caption>iPhone ekran değişimi, batarya değişimi ve anakart tamiri</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Blog ve Bilgi Sayfaları -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/blog/telefon-tamiri-fiyatlari-izmir.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.80</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/telefon-tamiri-fiyatlari.jpg</image:loc>
+            <image:title>İzmir Telefon Tamiri Fiyatları 2024</image:title>
+            <image:caption>Güncel telefon tamiri fiyat listesi ve servis ücretleri</image:caption>
+        </image:image>
+    </url>
+
+    <!-- Hizmet Alt Sayfaları -->
+    <url>
+        <loc>https://www.izmirtelefontamir.com/telefon-ekran-degisimi-izmir.html</loc>
+        <lastmod>2024-02-14T10:30:00+00:00</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+        <image:image>
+            <image:loc>https://www.izmirtelefontamir.com/assets/ekran-degisimi.jpg</image:loc>
+            <image:title>İzmir Telefon Ekran Değişimi</image:title>
+            <image:caption>Profesyonel ekran değişimi ve ekran tamiri hizmetleri</image:caption>
+        </image:image>
+    </url>
+
 </urlset>
