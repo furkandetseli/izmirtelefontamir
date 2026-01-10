@@ -1,17 +1,107 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sayfa Bulunamadı | İzmir Telefon Tamir</title>
+    
     <!-- Favicon ve Apple Touch Icon -->
     <link rel="icon" type="image/x-icon" href="assets/logo.jpg">
     <link rel="apple-touch-icon" href="assets/logo.jpg">
     <link rel="shortcut icon" href="assets/logo.jpg">
-        
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Ana CSS -->
+    <link rel="stylesheet" href="style.css">
+    
     <meta name="robots" content="noindex">
-    <!-- ... diğer meta etiketleri ... -->
-     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L8TW1JTSES">
-    </script>
+    
+    <style>
+        .error-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        
+        .error-icon {
+            font-size: 8rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            animation: bounce 2s ease-in-out infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .error-page h1 {
+            font-size: 3rem;
+            color: var(--text-dark);
+            margin-bottom: 1rem;
+        }
+        
+        .error-page p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            max-width: 500px;
+        }
+        
+        .error-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        .error-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .error-btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .error-btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(66, 133, 244, 0.3);
+        }
+        
+        .error-btn-secondary {
+            background: white;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+        
+        .error-btn-secondary:hover {
+            background: var(--primary);
+            color: white;
+            transform: translateY(-3px);
+        }
+    </style>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L8TW1JTSES"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
@@ -19,13 +109,22 @@
         gtag('config', 'G-L8TW1JTSES');
         gtag('config', 'AW-16840487881');
     </script>
-    <!-- Event snippet for İletişim conversion page --> 
-    <script>
-        gtag('event', 'conversion', {'send_to': 'AW-16840487881/ZdFrCO74mZcaEMnnld4-'});
-    </script>
 </head>
 <body>
-    <h1>Sayfa Bulunamadı</h1>
-    <p>Aradığınız sayfa bulunamadı. Ana sayfaya dönmek için <a href="/">tıklayın</a>.</p>
+    <div class="error-page">
+        <i class="fas fa-tools error-icon"></i>
+        <h1>Sayfa Bulunamadı</h1>
+        <p>Aradığınız sayfa mevcut değil veya taşınmış olabilir. Ana sayfaya dönün veya bizimle iletişime geçin.</p>
+        <div class="error-buttons">
+            <a href="index.html" class="error-btn error-btn-primary">
+                <i class="fas fa-home"></i>
+                Ana Sayfa
+            </a>
+            <a href="tel:+905411025956" class="error-btn error-btn-secondary">
+                <i class="fas fa-phone"></i>
+                Bizi Arayın
+            </a>
+        </div>
+    </div>
 </body>
-</html> 
+</html>
