@@ -14,7 +14,7 @@
     <!-- Yazı tipleri -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap" rel="stylesheet">
 
     <!-- İkonlar -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -158,38 +158,27 @@
 <body>
     <a class="skip-link" href="#main">İçeriğe geç</a>
 
-    <div class="topbar">
-        <div class="container">
-            <span><i class="fas fa-location-dot"></i> Karşıyaka merkezli · İzmir'in her yerine adresten adrese servis</span>
-            <div class="topbar-right">
-                <span><i class="far fa-clock"></i> Hafta içi 09:00–20:00 · Cumartesi 09:00–18:00</span>
-                <a href="mailto:izmirtelefontamir@gmail.com"><i class="far fa-envelope"></i> izmirtelefontamir@gmail.com</a>
-            </div>
-        </div>
-    </div>
-
     <header class="site-header">
         <div class="container">
             <a href="index.html" class="brand" aria-label="İzmir Telefon Tamir ana sayfa">
-                <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="16" fill="#14B8A6"/><rect x="20.5" y="12" width="23" height="40" rx="5.5" fill="none" stroke="#0B1F3B" stroke-width="4"/><path d="M25 33.5l5 5 10-11" fill="none" stroke="#0B1F3B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="13" fill="#14B8A6"/><rect x="20.5" y="12" width="23" height="40" rx="5.5" fill="none" stroke="#0B1F3B" stroke-width="4"/><path d="M25 33.5l5 5 10-11" fill="none" stroke="#0B1F3B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 <span class="brand-text">
                     <span class="brand-name">İzmir Telefon Tamir</span>
-                    <span class="brand-tag">TEKNİK SERVİS</span>
+                    <span class="brand-tag">Teknik Servis</span>
                 </span>
             </a>
 
             <nav class="main-nav" id="main-nav" aria-label="Ana menü">
-                <a href="index.html" aria-current="page">Ana Sayfa</a>
                 <a href="hizmetlerimiz.html">Hizmetler</a>
-                <a href="nasil-calisiyoruz.html">Nasıl Çalışıyoruz?</a>
+                <a href="nasil-calisiyoruz.html">Servis Süreci</a>
                 <a href="kurumsal.html">Kurumsal</a>
                 <a href="blog.html">Blog</a>
                 <a href="kurumsal.html#iletisim">İletişim</a>
             </nav>
 
             <div class="header-cta">
+                <a href="tel:+905411025956" class="header-phone"><span>Servis hattı</span>0541 102 59 56</a>
                 <a href="https://wa.me/905411025956" class="btn btn-wa btn-sm" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
-                <a href="tel:+905411025956" class="btn btn-dark btn-sm"><i class="fas fa-phone"></i> 0541 102 59 56</a>
             </div>
 
             <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Menüyü aç">
@@ -199,211 +188,115 @@
     </header>
 
     <main id="main">
-        <!-- Hero -->
         <section class="hero">
-            <div class="container">
-                <div>
-                    <span class="eyebrow">İzmir Teknik Servis · 2019'dan beri</span>
-                    <h1>Cihazınızı adresinizden alır, <em>aynı gün</em> onarıp geri getiririz.</h1>
-                    <p class="hero-lead">Telefon, tablet, bilgisayar, PlayStation, televizyon ve yazıcı için garantili teknik servis. Siz evden çıkmadan, şeffaf fiyat ve net süreyle.</p>
-                    <div class="hero-actions">
-                        <a href="https://wa.me/905411025956" class="btn btn-wa btn-lg" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp'tan Yazın</a>
-                        <a href="tel:+905411025956" class="btn btn-primary btn-lg"><i class="fas fa-phone"></i> 0541 102 59 56</a>
-                    </div>
-                    <ul class="hero-points">
-                        <li><i class="fas fa-circle-check"></i> Garantili onarım</li>
-                        <li><i class="fas fa-circle-check"></i> Onayınız olmadan işlem yok</li>
-                        <li><i class="fas fa-circle-check"></i> Kapıdan kapıya teslimat</li>
-                    </ul>
+            <div class="hero-text">
+                <p class="kicker">Yüksel İletişim teknik servis markası · 2019</p>
+                <h1>İzmir'in adresten adrese teknik servisi</h1>
+                <p class="lead">Telefon, tablet, bilgisayar, konsol, televizyon ve yazıcı onarımı. Cihazınızı adresinizden teslim alıyor, onayınızla onarıyor ve yine adresinize getiriyoruz.</p>
+                <div class="hero-actions">
+                    <a href="tel:+905411025956" class="btn btn-dark"><i class="fas fa-phone"></i> 0541 102 59 56</a>
+                    <a href="https://wa.me/905411025956" class="btn btn-outline" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp'tan yazın</a>
                 </div>
-                <div class="hero-visual">
-                    <div class="hero-photo">
-                        <img src="assets/nasil.jpg" alt="Teknisyenimiz bir akıllı telefonun ekranını değiştiriyor" width="1024" height="681" fetchpriority="high">
-                    </div>
-                    <div class="hero-badge b1">
-                        <span class="ico"><i class="fas fa-truck-fast"></i></span>
-                        <span><strong>Adresten adrese</strong>İzmir'in her ilçesine</span>
-                    </div>
-                    <div class="hero-badge b2">
-                        <span class="ico"><i class="fas fa-shield-halved"></i></span>
-                        <span><strong>6 ay garanti</strong>Telefon onarımlarında</span>
-                    </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/nasil.jpg" alt="Teknisyenimiz bir akıllı telefonun ekranını değiştiriyor" width="1024" height="681" fetchpriority="high">
+            </div>
+        </section>
+
+        <section class="facts" aria-label="Öne çıkanlar">
+            <div class="container facts-grid">
+                <div><strong>2019</strong><span>yılından beri Karşıyaka'da</span></div>
+                <div><strong>6 ay</strong><span>telefon onarımlarında garanti</span></div>
+                <div><strong>Aynı gün</strong><span>onarımların büyük çoğunluğu</span></div>
+                <div><strong>İzmir geneli</strong><span>adresten teslim alma ve getirme</span></div>
+            </div>
+        </section>
+
+        <section class="block" id="hizmetler">
+            <div class="container">
+                <div class="block-head">
+                    <h2>Hizmetler</h2>
+                    <p>Her marka ve modelde arıza tespiti, onarım ve parça değişimi. Ücreti işlemden önce bildiriyor, onayınız olmadan işlem yapmıyoruz.</p>
+                </div>
+                <div class="svc-list">
+                    <a class="svc-row" href="telefon-tamiri.html">
+                        <span class="svc-thumb"><img src="assets/telefon-tamiri.jpg" alt="" loading="lazy" width="800" height="600"></span>
+                        <span class="svc-name">Telefon Tamiri</span>
+                        <span class="svc-desc">Ekran, batarya, şarj soketi, kamera ve anakart onarımı. iPhone, Samsung, Xiaomi ve diğer markalar.</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a class="svc-row" href="tablet-tamiri.html">
+                        <span class="svc-thumb"><img src="assets/tablet-tamiri.jpg" alt="" loading="lazy" width="800" height="600"></span>
+                        <span class="svc-name">Tablet Tamiri</span>
+                        <span class="svc-desc">iPad ve Android tabletlerde ekran, dokunmatik, batarya ve şarj sorunları.</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a class="svc-row" href="bilgisayar-tamiri.html">
+                        <span class="svc-thumb"><img src="assets/bilgisayar-tamiri.jpg" alt="" loading="lazy" width="509" height="339"></span>
+                        <span class="svc-name">Bilgisayar Tamiri</span>
+                        <span class="svc-desc">Format, SSD ve RAM yükseltme, ekran ve klavye değişimi, veri kurtarma.</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a class="svc-row" href="playstation-tamiri.html">
+                        <span class="svc-thumb"><img src="assets/playstation-tamiri.jpg" alt="" loading="lazy"></span>
+                        <span class="svc-name">PlayStation Tamiri</span>
+                        <span class="svc-desc">PS4 ve PS5'te HDMI portu, ısınma, fan ve güç sorunları; kol onarımı.</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a class="svc-row" href="televizyon-tamiri.html">
+                        <span class="svc-thumb"><img src="assets/televizyon-tamiri.jpg" alt="" loading="lazy" width="612" height="439"></span>
+                        <span class="svc-name">Televizyon Tamiri</span>
+                        <span class="svc-desc">Smart, LED ve LCD televizyonlarda panel, anakart ve arka aydınlatma.</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a class="svc-row" href="yazici-tamiri.html">
+                        <span class="svc-thumb"><img src="assets/yazıcı-tamiri.jpg" alt="" loading="lazy" width="1000" height="1000"></span>
+                        <span class="svc-name">Yazıcı Tamiri</span>
+                        <span class="svc-desc">Lazer ve mürekkep püskürtmeli yazıcılarda bakım ve parça değişimi.</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- Güven şeridi -->
-        <div class="trust">
+        <section class="block block-soft" id="surec">
             <div class="container">
-                <div class="trust-grid">
-                    <div class="trust-item">
-                        <span class="ico"><i class="fas fa-house"></i></span>
-                        <div><strong>Evden teslim alıyoruz</strong><span>Konum atın, kuryemiz gelsin</span></div>
-                    </div>
-                    <div class="trust-item">
-                        <span class="ico"><i class="fas fa-screwdriver-wrench"></i></span>
-                        <div><strong>Uzman teknisyenler</strong><span>Mikroskop altında anakart onarımı</span></div>
-                    </div>
-                    <div class="trust-item">
-                        <span class="ico"><i class="fas fa-bolt"></i></span>
-                        <div><strong>Aynı gün teslim</strong><span>Onarımların çoğu gün içinde biter</span></div>
-                    </div>
-                    <div class="trust-item">
-                        <span class="ico"><i class="fas fa-receipt"></i></span>
-                        <div><strong>Şeffaf fiyat</strong><span>Ücreti işlemden önce söyleriz</span></div>
-                    </div>
+                <div class="block-head">
+                    <h2>Servis süreci</h2>
+                    <p>Cihazınız için evden çıkmanıza gerek yok. Süreç baştan sona telefon ve WhatsApp üzerinden ilerler.</p>
                 </div>
-            </div>
-        </div>
-
-        <!-- Hizmetler -->
-        <section class="section" id="hizmetler">
-            <div class="container">
-                <div class="section-head">
-                    <span class="eyebrow">Hizmetlerimiz</span>
-                    <h2>Neleri onarıyoruz?</h2>
-                    <p>Altı cihaz grubunda, tüm marka ve modellerde garantili teknik servis.</p>
-                </div>
-                <div class="svc-grid">
-                    <article class="svc-card reveal">
-                        <div class="svc-media"><img src="assets/telefon-tamiri.jpg" alt="Telefon ekran değişimi" loading="lazy" width="800" height="600"></div>
-                        <div class="svc-body">
-                            <h3><i class="fas fa-mobile-screen"></i> Telefon Tamiri</h3>
-                            <p>iPhone, Samsung, Xiaomi ve tüm Android modellerde ekran, batarya, şarj soketi, kamera ve anakart onarımı.</p>
-                            <ul class="svc-tags"><li>Ekran</li><li>Batarya</li><li>Şarj soketi</li></ul>
-                            <a href="telefon-tamiri.html" class="link-arrow">Detaylı bilgi <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </article>
-                    <article class="svc-card reveal">
-                        <div class="svc-media"><img src="assets/tablet-tamiri.jpg" alt="Tablet tamiri" loading="lazy" width="800" height="600"></div>
-                        <div class="svc-body">
-                            <h3><i class="fas fa-tablet-screen-button"></i> Tablet Tamiri</h3>
-                            <p>iPad ve Android tabletlerde ekran, dokunmatik, batarya ve şarj sorunlarına garantili çözüm.</p>
-                            <ul class="svc-tags"><li>iPad</li><li>Dokunmatik</li><li>Batarya</li></ul>
-                            <a href="tablet-tamiri.html" class="link-arrow">Detaylı bilgi <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </article>
-                    <article class="svc-card reveal">
-                        <div class="svc-media"><img src="assets/bilgisayar-tamiri.jpg" alt="Dizüstü bilgisayar tamiri" loading="lazy" width="509" height="339"></div>
-                        <div class="svc-body">
-                            <h3><i class="fas fa-laptop"></i> Bilgisayar Tamiri</h3>
-                            <p>Format, donanım yükseltme, ekran ve klavye değişimi, yazılım sorunları ve veri kurtarma.</p>
-                            <ul class="svc-tags"><li>Format</li><li>SSD yükseltme</li><li>Veri kurtarma</li></ul>
-                            <a href="bilgisayar-tamiri.html" class="link-arrow">Detaylı bilgi <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </article>
-                    <article class="svc-card reveal">
-                        <div class="svc-media"><img src="assets/playstation-tamiri.jpg" alt="PlayStation konsol tamiri" loading="lazy"></div>
-                        <div class="svc-body">
-                            <h3><i class="fas fa-gamepad"></i> PlayStation Tamiri</h3>
-                            <p>PS4 ve PS5'te HDMI portu, ısınma, fan, güç ve kol (DualSense/DualShock) onarımı.</p>
-                            <ul class="svc-tags"><li>HDMI</li><li>Fan &amp; macun</li><li>Kol tamiri</li></ul>
-                            <a href="playstation-tamiri.html" class="link-arrow">Detaylı bilgi <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </article>
-                    <article class="svc-card reveal">
-                        <div class="svc-media"><img src="assets/televizyon-tamiri.jpg" alt="Televizyon tamiri" loading="lazy" width="612" height="439"></div>
-                        <div class="svc-body">
-                            <h3><i class="fas fa-tv"></i> Televizyon Tamiri</h3>
-                            <p>Smart, LED ve LCD televizyonlarda panel, anakart, besleme ve arka aydınlatma onarımı.</p>
-                            <ul class="svc-tags"><li>Panel</li><li>Anakart</li><li>Backlight</li></ul>
-                            <a href="televizyon-tamiri.html" class="link-arrow">Detaylı bilgi <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </article>
-                    <article class="svc-card reveal">
-                        <div class="svc-media"><img src="assets/yazıcı-tamiri.jpg" alt="Yazıcı tamiri" loading="lazy" width="1000" height="1000"></div>
-                        <div class="svc-body">
-                            <h3><i class="fas fa-print"></i> Yazıcı Tamiri</h3>
-                            <p>Lazer ve mürekkep püskürtmeli yazıcılarda bakım, kağıt sıkışması ve parça değişimi.</p>
-                            <ul class="svc-tags"><li>Lazer</li><li>Mürekkep</li><li>Bakım</li></ul>
-                            <a href="yazici-tamiri.html" class="link-arrow">Detaylı bilgi <i class="fas fa-arrow-right"></i></a>
-                        </div>
-                    </article>
-                </div>
+                <ol class="process">
+                    <li><span>01</span><h3>Arızayı bildirin</h3><p>Bizi arayın; tamir bedelini ve süresini önceden söyleyelim.</p></li>
+                    <li><span>02</span><h3>Konum gönderin</h3><p>WhatsApp'tan konum atın, ekibimiz cihazı gün içinde teslim alsın.</p></li>
+                    <li><span>03</span><h3>Tespit ve onay</h3><p>Arıza tespit edilir, onarım ancak onayınızla başlar.</p></li>
+                    <li><span>04</span><h3>Adrese teslim</h3><p>Test edilen cihazınız adresinize getirilir.</p></li>
+                </ol>
+                <p class="fineprint">Onarım yaptırılırsa arıza tespiti ücretsizdir. Tespitten sonra onarımdan vazgeçilen cihazlar için 500₺ tespit ücreti alınır.</p>
             </div>
         </section>
 
-        <!-- Süreç -->
-        <section class="section section-dark" id="surec">
-            <div class="container">
-                <div class="section-head">
-                    <span class="eyebrow">Nasıl çalışıyoruz?</span>
-                    <h2>Dört adımda, evden çıkmadan onarım</h2>
-                    <p>Arızayı dinler, fiyatı söyler, onayınızı alır ve cihazınızı kapınıza getiririz.</p>
-                </div>
-                <div class="steps">
-                    <div class="step-card reveal">
-                        <span class="num">ADIM 01</span>
-                        <div class="ico"><i class="fas fa-phone"></i></div>
-                        <h3>Bizi arayın</h3>
-                        <p>Arızayı anlatın; tamir bedelini ve süresini hemen bildirelim.</p>
-                    </div>
-                    <div class="step-card reveal">
-                        <span class="num">ADIM 02</span>
-                        <div class="ico"><i class="fas fa-location-dot"></i></div>
-                        <h3>Konum gönderin</h3>
-                        <p>WhatsApp'tan konumunuzu atın; ekibimiz gün içinde cihazı teslim alsın.</p>
-                    </div>
-                    <div class="step-card reveal">
-                        <span class="num">ADIM 03</span>
-                        <div class="ico"><i class="fas fa-magnifying-glass"></i></div>
-                        <h3>Tespit ve onay</h3>
-                        <p>Arıza tespit edilir, onayınız alındıktan sonra onarım başlar.</p>
-                    </div>
-                    <div class="step-card reveal">
-                        <span class="num">ADIM 04</span>
-                        <div class="ico"><i class="fas fa-truck-fast"></i></div>
-                        <h3>Adrese teslim</h3>
-                        <p>Onarılan cihazınız test edilip adresinize teslim edilir.</p>
-                    </div>
-                </div>
-                <div class="notes">
-                    <div class="note">
-                        <i class="fas fa-circle-info"></i>
-                        <div>
-                            <h3>Arıza tespit ücreti</h3>
-                            <p>Onarımı yaptırırsanız arıza tespiti ücretsizdir. Tespitten sonra onarımdan vazgeçilen cihazlar için 500₺ tespit ücreti alınır.</p>
-                        </div>
-                    </div>
-                    <div class="note">
-                        <i class="far fa-clock"></i>
-                        <div>
-                            <h3>Onarım süresi</h3>
-                            <p>Cihazların çoğu aynı gün içinde onarılıp teslim edilir.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Kurumsal -->
-        <section class="section">
-            <div class="container split">
-                <div class="split-media reveal">
+        <section class="block">
+            <div class="container about">
+                <div class="about-image">
                     <img src="assets/dukkan.jpg" alt="Yüksel İletişim Karşıyaka mağazası" loading="lazy" width="1600" height="1200">
-                    <div class="stamp"><strong>2019</strong><span>yılından beri Karşıyaka'da</span></div>
                 </div>
-                <div>
-                    <span class="eyebrow">Biz kimiz?</span>
-                    <h2>Yüksel İletişim güvencesiyle teknik servis</h2>
-                    <p>İzmir Telefon Tamir, Yüksel İletişim'in teknik servis markasıdır. Karşıyaka Fikri Altay'daki servis merkezimizde deneyimli teknisyenlerimizle her marka ve model cihazı onarıyoruz.</p>
-                    <ul class="checklist">
-                        <li><i class="fas fa-check"></i> Garantili işçilik ve parça</li>
-                        <li><i class="fas fa-check"></i> İşlem öncesi net fiyat</li>
-                        <li><i class="fas fa-check"></i> Fiziki mağaza ve servis</li>
-                        <li><i class="fas fa-check"></i> İzmir geneline kurye</li>
-                    </ul>
-                    <a href="kurumsal.html" class="btn btn-dark">Kurumsal sayfamız <i class="fas fa-arrow-right"></i></a>
+                <div class="about-body">
+                    <h2>Fiziki mağazası olan, adı bilinen bir servis</h2>
+                    <p>İzmir Telefon Tamir, Karşıyaka Fikri Altay'daki Yüksel İletişim mağazasının teknik servis markasıdır. Cihazınız onarım boyunca kendi servis merkezimizde kalır; işlemleri deneyimli teknisyenlerimiz yapar.</p>
+                    <dl class="about-facts">
+                        <div><dt>Adres</dt><dd>Fikri Altay Mah. Erdoğan Akkaya Sk. No:29/A, Karşıyaka</dd></div>
+                        <div><dt>Çalışma saatleri</dt><dd>Hafta içi 09:00–20:00 · Cumartesi 09:00–18:00</dd></div>
+                    </dl>
+                    <a href="kurumsal.html" class="text-link">Kurumsal bilgiler <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
         </section>
 
-        <!-- SSS -->
-        <section class="section section-soft" id="sss">
-            <div class="container">
-                <div class="section-head">
-                    <span class="eyebrow">Sık sorulan sorular</span>
-                    <h2>Aklınıza takılanlar</h2>
+        <section class="block block-soft" id="sss">
+            <div class="container faq-wrap">
+                <div class="block-head stacked">
+                    <h2>Sık sorulan sorular</h2>
+                    <p>Başka bir sorunuz varsa <a href="tel:+905411025956">0541 102 59 56</a> numarasından bize ulaşın.</p>
                 </div>
                 <div class="faq">
                     <details>
@@ -429,21 +322,17 @@
                 </div>
             </div>
         </section>
-
-
     </main>
 
-    <section class="cta-wrap">
-        <div class="container">
-            <div class="cta-band">
-                <div>
-                    <h2>Cihazınız mı arızalandı?</h2>
-                    <p>Bizi arayın ya da WhatsApp'tan yazın; arızayı dinleyelim, fiyat ve süreyi hemen söyleyelim.</p>
-                </div>
-                <div class="cta-actions">
-                    <a href="https://wa.me/905411025956" class="btn btn-wa btn-lg" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp'tan Yazın</a>
-                    <a href="tel:+905411025956" class="btn btn-primary btn-lg"><i class="fas fa-phone"></i> Hemen Arayın</a>
-                </div>
+    <section class="cta">
+        <div class="container cta-inner">
+            <div>
+                <h2>Arızayı anlatın, fiyatı ve süreyi hemen söyleyelim.</h2>
+                <p>Hafta içi 09:00–20:00, Cumartesi 09:00–18:00 arasında arayabilir ya da WhatsApp'tan yazabilirsiniz.</p>
+            </div>
+            <div class="cta-actions">
+                <a href="tel:+905411025956" class="btn btn-light"><i class="fas fa-phone"></i> 0541 102 59 56</a>
+                <a href="https://wa.me/905411025956" class="btn btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp'tan yazın</a>
             </div>
         </div>
     </section>
@@ -453,18 +342,13 @@
             <div class="footer-grid">
                 <div>
                     <a href="index.html" class="brand" aria-label="İzmir Telefon Tamir ana sayfa">
-                        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="16" fill="#14B8A6"/><rect x="20.5" y="12" width="23" height="40" rx="5.5" fill="none" stroke="#0B1F3B" stroke-width="4"/><path d="M25 33.5l5 5 10-11" fill="none" stroke="#0B1F3B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="13" fill="#14B8A6"/><rect x="20.5" y="12" width="23" height="40" rx="5.5" fill="none" stroke="#0B1F3B" stroke-width="4"/><path d="M25 33.5l5 5 10-11" fill="none" stroke="#0B1F3B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
                         <span class="brand-text">
                             <span class="brand-name">İzmir Telefon Tamir</span>
-                            <span class="brand-tag">TEKNİK SERVİS</span>
+                            <span class="brand-tag">Teknik Servis</span>
                         </span>
                     </a>
-                    <p class="footer-about">Yüksel İletişim'in teknik servis markası. 2019'dan beri İzmir'de telefon, tablet, bilgisayar, konsol, TV ve yazıcı onarımı.</p>
-                    <div class="socials">
-                        <a href="https://www.instagram.com/izmirtelefontamir35" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.facebook.com/izmirtelefontamir" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="https://wa.me/905411025956" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                    </div>
+                    <p class="footer-about">Yüksel İletişim'in teknik servis markası. 2019'dan beri Karşıyaka'da.</p>
                 </div>
                 <div>
                     <h4>Hizmetler</h4>
@@ -481,30 +365,33 @@
                     <h4>Kurumsal</h4>
                     <ul>
                         <li><a href="kurumsal.html">Hakkımızda</a></li>
-                        <li><a href="nasil-calisiyoruz.html">Nasıl Çalışıyoruz?</a></li>
+                        <li><a href="nasil-calisiyoruz.html">Servis Süreci</a></li>
                         <li><a href="karsiyaka-telefon-tamiri.html">Karşıyaka Telefon Tamiri</a></li>
                         <li><a href="blog.html">Blog</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4>İletişim</h4>
-                    <ul class="footer-contact">
-                        <li><i class="fas fa-phone"></i><a href="tel:+905411025956">0541 102 59 56</a></li>
-                        <li><i class="fas fa-envelope"></i><a href="mailto:izmirtelefontamir@gmail.com">izmirtelefontamir@gmail.com</a></li>
-                        <li><i class="fas fa-location-dot"></i><span>Fikri Altay Mah. Erdoğan Akkaya Sk. No:29/A, 35570 Karşıyaka/İzmir</span></li>
-                        <li><i class="far fa-clock"></i><span>Hafta içi 09:00–20:00<br>Cumartesi 09:00–18:00</span></li>
-                    </ul>
+                    <address class="footer-contact">
+                        Fikri Altay Mah. Erdoğan Akkaya Sk. No:29/A<br>35570 Karşıyaka / İzmir<br><br>
+                        <a href="tel:+905411025956">0541 102 59 56</a><br>
+                        <a href="mailto:izmirtelefontamir@gmail.com">izmirtelefontamir@gmail.com</a><br><br>
+                        Hafta içi 09:00–20:00<br>Cumartesi 09:00–18:00
+                    </address>
                 </div>
             </div>
             <div class="footer-bottom">
-                <span>&copy; <span data-year>2026</span> İzmir Telefon Tamir · Yüksel İletişim. Tüm hakları saklıdır.</span>
-                <span>Karşıyaka, İzmir</span>
+                <span>&copy; <span data-year>2026</span> İzmir Telefon Tamir · Yüksel İletişim</span>
+                <span class="footer-social">
+                    <a href="https://www.instagram.com/izmirtelefontamir35" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.facebook.com/izmirtelefontamir" target="_blank" rel="noopener">Facebook</a>
+                </span>
             </div>
         </div>
     </footer>
 
     <div class="mobile-bar">
-        <a href="tel:+905411025956" class="btn btn-dark"><i class="fas fa-phone"></i> Hemen Ara</a>
+        <a href="tel:+905411025956" class="btn btn-dark"><i class="fas fa-phone"></i> Ara</a>
         <a href="https://wa.me/905411025956" class="btn btn-wa" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
     </div>
 
